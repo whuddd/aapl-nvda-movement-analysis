@@ -1,0 +1,2 @@
+model,cumulative_return,max_drawdown,sharpe,avg_daily_return,num_days
+random_forest,0.14102328708107614,-0.06857237946175843,2.6123141195815904,0.00420361483234881,34

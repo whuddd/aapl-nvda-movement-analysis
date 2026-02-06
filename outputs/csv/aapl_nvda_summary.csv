@@ -1,0 +1,7 @@
+metric,value
+same_day_return_corr,0.4166680832702987
+same_day_direction_corr,0.19504252476684877
+opposite_day_rate,0.40145985401459855
+excess_return_corr,-0.32479852331196785
+excess_direction_corr,-0.2856305036506704
+excess_opposite_day_rate,0.6423357664233577
